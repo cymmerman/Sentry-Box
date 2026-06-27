@@ -1,0 +1,14 @@
+[Unit]
+Description=Sentry Box AI Detection Service
+After=network.target
+
+[Service]
+Type=simple
+User=tyler
+WorkingDirectory=/home/tyler/sentry-box
+ExecStart=/home/tyler/sentry-box/venv/bin/python3 /home/tyler/sentry-box/stream.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

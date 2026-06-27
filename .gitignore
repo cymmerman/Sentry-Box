@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+events.log
+yolov8n.pt
+yolov8n.onnx
+yolov8n_openvino_model
